@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Prabu Engineering Lab"/>
+</p>
+
 PRABU | ENGINEERING LAB
 
 Ideas → Systems → Impact.
