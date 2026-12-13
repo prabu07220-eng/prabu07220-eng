@@ -79,10 +79,8 @@ A web application for tracking expenses, managing budgets, and visualizing spend
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Codeium](https://img.shields.io/badge/Codeium-09B6A2?style=for-the-badge)
-![Bolt.new](https://img.shields.io/badge/Bolt.new-000000?style=for-the-badge)
-![v0.dev](https://img.shields.io/badge/v0.dev-000000?style=for-the-badge)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
+![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
 
 
 ---
