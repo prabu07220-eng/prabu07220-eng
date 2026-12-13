@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Prabu 👋
 
-<!--
-**prabu07220-eng/prabu07220-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student | Frontend & Full-Stack Developer
 
-Here are some ideas to get you started:
+I build web applications, AI-powered systems, and research-oriented software projects. I enjoy exploring how technologies work internally and turning ideas into practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Featured Projects
+
+1. Disinformation Analyst
+
+- AI-agent evaluation environment for disinformation analysis.
+- Node classification, propagation tracing, and severity scoring.
+- Python, FastAPI, Graph-based evaluation.
+
+2. Face Attendance System
+
+- Computer vision-based face recognition attendance system.
+- Automated attendance tracking and reporting.
+- Python, OpenCV, Flask, MySQL.
+
+3. Expense Tracker
+
+- Personal expense tracking and visualization application.
+- Transaction management, category filters, and budget tracking.
+- React, JavaScript, Vite, Recharts.
+
+🛠️ Technologies & Tools
+
+- Frontend: HTML, CSS, JavaScript, React, Tailwind CSS
+- Backend: Node.js, Express.js, FastAPI
+- Database: MongoDB, MySQL
+- Tools: Git, GitHub, Vite, Docker
+- Exploring: AI Systems, Computer Vision, Three.js
+
+📌 Connect With Me
+
+- Portfolio: https://prabu07220-eng.github.io/Prabu-portfolio/
+- GitHub: https://github.com/prabu07220-eng
+- Email: prabu07220@gmail.com
